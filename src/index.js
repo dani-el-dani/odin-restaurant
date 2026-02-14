@@ -22,4 +22,4 @@ tabButtons.forEach(button => {
     })
 })
 
-content.appendChild(menuPage())
+content.appendChild(homePage())

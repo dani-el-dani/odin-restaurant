@@ -10,6 +10,11 @@ export default {
         clean:true
     },
 
+    devtool: "eval-source-map",
+    devServer: {
+        watchFiles: ["./index.html"],
+    },
+
     plugins:[
         new HtmlWebpackPlugin({
             filename: "index.html",
